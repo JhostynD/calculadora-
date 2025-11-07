@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <div id="historial"></div>
+    <input type="text" id="display" readonly>
+    <form id="f1" name="f1" action="#" method="get">
+        <div class="calculadora">
+            <table>
+                <tr>
+                    <td><button type="button" class="num" onclick="agregarNumero(7)">7</button></td>
+                    <td><button type="button" class="num" onclick="agregarNumero(8)">8</button></td>
+                    <td><button type="button" class="num" onclick="agregarNumero(9)">9</button></td>
+                </tr>
+                <tr>
+                    <td><button type="button" class="num" onclick="agregarNumero(4)">4</button></td>
+                    <td><button type="button" class="num" onclick="agregarNumero(5)">5</button></td>
+                    <td><button type="button" class="num" onclick="agregarNumero(6)">6</button></td>
+                    <td><button type="button" class="op" onclick="agregarOperador('-')">-</button></td>
+                </tr>
+                <tr>
+                    <td><button type="button" class="num" onclick="agregarNumero(1)">1</button></td>
+                    <td><button type="button" class="num" onclick="agregarNumero(2)">2</button></td>
+                    <td><button type="button" class="num" onclick="agregarNumero(3)">3</button></td>
+                    <td><button type="button" class="op" onclick="agregarOperador('+')">+</button></td>
+                </tr>
+                <tr>
+                    <td><button type="button" class="num" onclick="agregarOperador('/')">/</button></td>
+                    <td><button type="button" class="num" onclick="agregarNumero(0)">0</button></td>
+                    <td><button type="button" class="num" onclick="agregarNumero('.')">.</button></td>
+                    <td><button type="button" class="op" onclick="calcular()">=</button></td>
+                </tr>
+        </div>
+        <tr>
+            <td colspan="2">
+                <button type="button" class="Borrar" onclick="borrar()">Limpiar</button>
+            </td>
+        </tr>
+        </table>
+    </form>
+
+     <script src="calculator.js"></script>
+    
+ </body>
+ </html>
